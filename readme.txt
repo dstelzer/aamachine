@@ -1,3 +1,6 @@
+NOTE: This is Daniel Stelzer's personal fork, with no Claude or Copilot commits
+included. The code itself should be effectively no different from the main repo.
+
 This textfile uses UTF-8 encoding.
 
 This archive contains version 1.1 of the Å-machine specification, and version
